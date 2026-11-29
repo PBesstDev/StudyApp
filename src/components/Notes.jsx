@@ -18,14 +18,14 @@ export default function Notes() {
     loadInitialSubjects()
   }, [])
 
-  // Load initial subjects from local storage and server if logged in
+  // Load initial subjects from local storage
   const loadInitialSubjects = async () => {
     // Create a scoped constant, load subjects from local storage into it, 
-    // and set the subjects state to that constant
+    // and set subjects state to that constant
     const local = loadSubjects()
     setSubjects(local)
 
-    // If logged in, also load subjects from the server and merge them with local subjects
+    // for the above, if user is logged in, also load subjects from the server and merge them with local subjects
     if (isLoggedIn()) {
       try {
         const serverSubs = await getSubjects()

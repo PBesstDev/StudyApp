@@ -85,7 +85,8 @@ export default function Study() {
     }
   }
 
-  // Select a search result and load its card into the study view
+  // Select a a result from the returned search,
+  // and load its card into the study view
   const selectResult = async (result) => {
     try {
       // Create a scoped constant for locally stored cards and load server cards when needed

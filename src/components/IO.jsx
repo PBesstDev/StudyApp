@@ -46,7 +46,6 @@ export default function IO() {
 
   // Set the selected subject and show a preview of its locally stored cards
   const showPreview = (subject) => {
-    // Store the selected subject and load its cards into the preview
     setSelectedSubject(subject)
     setPreview(getSubjectCards(subject))
   }
@@ -116,8 +115,11 @@ export default function IO() {
     }
   }
 
-  // Handle file selection and import cards into the selected upload subject
+  // Handle uploading a file (a JSON or JSONL file) directly to the server; 
+  // this includes reading its content, and processing the cards for the selected subject
   const handleFileUpload = (e) => {
+    // Clear the previous status
+    setStatus('')
     // Create a scoped constant for the selected file and validate the upload fields
     const file = e.target.files[0]
     if (!file || !uploadSubject) return setStatus('Select file and enter subject')

@@ -11,11 +11,12 @@ export default function Auth({ onAuthChange }) {
 
   // Submit the login or registration form and update the authentication state
   const handleSubmit = async (e) => {
-    // Prevent the default form submission and clear the previous status
+    // preventDefault() is a native react method that prevents the default form submission
     e.preventDefault();
+    // clear previous status, if any
     setStatus('');
     try {
-      // Use the selected mode to log in or register a new account
+      // Try to log in or register, depending on the current mode selected by the user; update the status message accordingly
       if (mode === 'login') {
         await login(username, password);
         setStatus('Logged in');
@@ -41,7 +42,7 @@ export default function Auth({ onAuthChange }) {
     onAuthChange?.(false);
   };
 
-  // Return the logged-in view when the user is authenticated
+  // Return the logged-in view when the user is authenticated...
   if (loggedIn) {
     return (
       <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 8 }}>
@@ -51,7 +52,7 @@ export default function Auth({ onAuthChange }) {
     );
   }
 
-  // Return the actual JSX component for the login and registration form
+  // ...else, return the actual JSX component for the login and registration form
   return (
     <form onSubmit={handleSubmit} style={{ marginLeft: 'auto', display: 'flex', gap: 6, alignItems: 'center' }}>
       <input
