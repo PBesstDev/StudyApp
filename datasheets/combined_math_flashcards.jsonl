@@ -1,0 +1,454 @@
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a group?", "answer": "A set G with a binary operation * that is associative, has an identity element e, and every element has an inverse.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the order of an element g in a group?", "answer": "The smallest positive integer k such that g^k = e, or infinite if none.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a subgroup?", "answer": "A subset H of G that is itself a group under the same operation.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the Lagrange theorem?", "answer": "If H is a subgroup of a finite group G, then |H| divides |G|.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a normal subgroup?", "answer": "A subgroup N of G such that gN = Ng for all g in G (or gNg^{-1} = N).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a quotient group?", "answer": "For normal N, G/N is the set of cosets with operation (aN)(bN) = (ab)N.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a homomorphism?", "answer": "A map φ: G → H such that φ(ab) = φ(a)φ(b).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is an isomorphism?", "answer": "A bijective homomorphism; groups are isomorphic if such exists.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the symmetric group S_n?", "answer": "All permutations of {1,2,...,n} under composition; order n!.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the alternating group A_n?", "answer": "The subgroup of even permutations in S_n; index 2, order n!/2.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the dihedral group D_n?", "answer": "Symmetries of regular n-gon: n rotations and n reflections; order 2n.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are the groups of order p^2 for prime p?", "answer": "Either Z/p^2 or (Z/p)^2; both abelian.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is Burnside's lemma?", "answer": "Number of orbits = (1/|G|) sum_{g in G} Fix(g).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the class equation?", "answer": "|G| = |Z(G)| + sum |G : C_G(x_i)| over non-central conjugacy class reps.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a p-group?", "answer": "Group of order p^k for prime p.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the center Z(G)?", "answer": "Elements that commute with everything in G.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a conjugacy class?", "answer": "Equivalence class under conjugation: g ~ h if h = xgx^{-1} for some x.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the Sylow p-subgroup?", "answer": "A maximal p-subgroup, of order the highest power of p dividing |G|.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State the first isomorphism theorem.", "answer": "G / ker(φ) ≅ im(φ) for homomorphism φ.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a simple group?", "answer": "A nontrivial group with no proper nontrivial normal subgroups.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a ring?", "answer": "Set R with + and * : (R,+) abelian group, * associative, distributive over +.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a commutative ring with unity?", "answer": "Ring where * is commutative and has 1.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is an integral domain?", "answer": "Commutative ring with unity and no zero divisors.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a field?", "answer": "Integral domain where every nonzero element has multiplicative inverse.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is an ideal?", "answer": "Additive subgroup I such that rI ⊆ I and Ir ⊆ I for all r in R.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a principal ideal?", "answer": "Ideal generated by one element: (a) = {ra | r in R}.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a prime ideal?", "answer": "Proper ideal P such that ab in P implies a in P or b in P.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a maximal ideal?", "answer": "Proper ideal not contained in larger proper ideal; R/M is a field.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is the characteristic of a ring?", "answer": "Smallest positive n with n*1=0, or 0.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a polynomial ring?", "answer": "R[x]: polynomials with coefficients in R, under usual + and *.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is an irreducible polynomial?", "answer": "Nonconstant polynomial that cannot be factored into nonunits of lower degree.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a Euclidean domain?", "answer": "Integral domain with a Euclidean function allowing division algorithm.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a PID?", "answer": "Principal Ideal Domain: integral domain where every ideal is principal.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a UFD?", "answer": "Unique Factorization Domain: every nonzero nonunit has unique factorization into irreducibles up to units.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is the fundamental theorem of arithmetic?", "answer": "Every integer >1 has unique prime factorization.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the order of a group?", "answer": "The number of elements in the group.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is an abelian group?", "answer": "A group where the operation is commutative: ab = ba for all a, b.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a cyclic group?", "answer": "A group generated by a single element.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the symmetric group S_n?", "answer": "The group of all permutations of n elements under composition.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the dihedral group D_n?", "answer": "The group of symmetries of a regular n-gon, of order 2n.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the quaternion group Q_8?", "answer": "The nonabelian group of order 8 with elements ±1, ±i, ±j, ±k and relations i^2=j^2=k^2=ijk=-1.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State Cayley's Theorem.", "answer": "Every group is isomorphic to a subgroup of some symmetric group.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the kernel of a homomorphism?", "answer": "The set of elements that map to the identity.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the first isomorphism theorem?", "answer": "If φ: G → H is a homomorphism, then G/ker(φ) ≅ im(φ).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a normal subgroup?", "answer": "A subgroup N such that gNg^{-1} = N for all g in G, or left and right cosets coincide.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are cosets?", "answer": "For a subgroup H and g in G, the left coset is gH = {gh | h in H}.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the index of a subgroup?", "answer": "The number of distinct cosets of H in G, denoted [G:H].", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State the Sylow theorems briefly.", "answer": "For |G| = p^n m with p not dividing m: there exist subgroups of order p^n; all are conjugate; the number of them is 1 mod p and divides m.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the center of a group?", "answer": "Z(G) = {z in G | zg = gz for all g in G}.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a conjugacy class?", "answer": "The set of all conjugates of an element: {gag^{-1} | g in G}.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a ring?", "answer": "A set with addition and multiplication where addition is an abelian group, multiplication is associative and distributive over addition.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a commutative ring?", "answer": "A ring where multiplication is commutative.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a field?", "answer": "A commutative ring with unity where every nonzero element has a multiplicative inverse.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is an ideal of a ring?", "answer": "A subset I such that I is an additive subgroup and for any r in R, i in I, ri and ir are in I.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a prime ideal?", "answer": "An ideal P ≠ R such that if ab in P then a in P or b in P.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a maximal ideal?", "answer": "A proper ideal not contained in any larger proper ideal; R/M is a field.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is the characteristic of a ring?", "answer": "The smallest positive integer n such that n*1 = 0, or 0 if none exists.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a principal ideal domain (PID)?", "answer": "An integral domain where every ideal is principal (generated by one element).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is a unique factorization domain (UFD)?", "answer": "An integral domain where every nonzero nonunit factors uniquely into irreducibles up to units and order.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings and Fields", "question": "What is an irreducible element?", "answer": "A nonunit that cannot be written as a product of two nonunits.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are the groups of order 4?", "answer": "The cyclic group $\\mathbb{Z}/4\\mathbb{Z}$ and the Klein four-group $(\\mathbb{Z}/2\\mathbb{Z})^2$.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a simple group?", "answer": "A group with no nontrivial normal subgroups.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State Lagrange's Theorem.", "answer": "The order of any subgroup H of a finite group G divides the order of G.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the one-step subgroup test?", "answer": "If for all a, b in H, ab^{-1} is in H, then H is a subgroup.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are the groups of order 6?", "answer": "The cyclic group $\\mathbb{Z}/6\\mathbb{Z}$ (abelian) and the dihedral group D_3 (nonabelian, isomorphic to S_3).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the alternating group A_n?", "answer": "The subgroup of even permutations in the symmetric group S_n, which is the kernel of the sign homomorphism.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State Burnside's Lemma (or formula).", "answer": "The number of orbits of a group action of G on X is (1/|G|) times the sum over g in G of the number of fixed points of g.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the class equation?", "answer": "|G| = |Z(G)| + sum [G : C_G(x_i)], where the sum is over representatives of conjugacy classes not in the center.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a p-group?", "answer": "A group whose order is a power of a prime p.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are elementary divisors in the fundamental theorem of finitely generated abelian groups?", "answer": "The decomposition of a finite abelian group into a direct sum of cyclic groups of prime power order.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State Fermat's Little Theorem.", "answer": "If p is prime and a is not divisible by p, then a^{p-1} ≡ 1 mod p. Also a^p ≡ a mod p.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the centralizer of a subset S in a group G?", "answer": "The set of elements g in G that commute with every element of S.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the normalizer of a subset S in a group G?", "answer": "The set of elements g in G such that gSg^{-1} = S.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a transitive group action?", "answer": "An action of G on X such that for any two elements x, y in X, there is some g in G with g·x = y.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What are the groups of order 8?", "answer": "Abelian: Z/8, Z/4 x Z/2, (Z/2)^3. Nonabelian: D_4 and Q_8 (quaternion group).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a solvable group?", "answer": "A group that has a composition series with all abelian composition factors.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a composition series?", "answer": "A chain of subgroups from the trivial group to G where each is normal in the next and the successive quotients are simple groups.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "How can you recognize when a group is a direct product of two subgroups?", "answer": "If H and K are subgroups with H ∩ K = {e}, G = HK, and both H and K are normal in G.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the sign of a permutation?", "answer": "Even if it is a product of an even number of transpositions (sign +1), odd if odd number (sign -1).", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "State Euler's Theorem.", "answer": "If a and n are coprime, then a^{φ(n)} ≡ 1 mod n, where φ is Euler's totient function.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a group?", "answer": "A set with an associative binary operation, identity element, and every element has an inverse.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is an abelian group?", "answer": "A group where the operation is commutative.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is Lagrange's theorem?", "answer": "The order of any subgroup divides the order of the group.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is a normal subgroup?", "answer": "A subgroup H such that gHg^{-1} = H for all g in G.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the order of an element?", "answer": "The smallest positive integer k such that a^k = e.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the symmetric group S_n?", "answer": "The group of all permutations of n elements.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Groups", "question": "What is the alternating group A_n?", "answer": "The subgroup of even permutations in S_n.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings", "question": "What is a ring?", "answer": "A set with addition and multiplication; addition makes it an abelian group, multiplication is associative and distributive.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings", "question": "What is an integral domain?", "answer": "A commutative ring with unity and no zero divisors.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings", "question": "What is a prime ideal?", "answer": "An ideal P such that if ab ∈ P then a ∈ P or b ∈ P.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Rings", "question": "What is a maximal ideal?", "answer": "A proper ideal not contained in any larger proper ideal.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Fields", "question": "What is a field extension?", "answer": "A field K containing a subfield F.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Fields", "question": "What is the degree of a field extension?", "answer": "The dimension of K as a vector space over F.", "level": "undergraduate"}
+{"subject": "Abstract Algebra", "topic": "Fields", "question": "What is a Galois group?", "answer": "The group of automorphisms of K that fix F.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Quadratic Equations", "question": "What is the quadratic formula?", "answer": "x = [-b ± sqrt(b² - 4ac)] / (2a) for ax² + bx + c = 0.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Quadratic Equations", "question": "What is the discriminant and what does it indicate?", "answer": "D = b² - 4ac. D > 0: two distinct real roots; D = 0: one real root; D < 0: two complex conjugate roots.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Quadratic Equations", "question": "How do you complete the square?", "answer": "For x² + bx, add (b/2)² to get (x + b/2)².", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Quadratic Equations", "question": "What is the vertex form of a quadratic?", "answer": "a(x - h)² + k, where (h, k) is the vertex.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Polynomials", "question": "What is the degree of a polynomial?", "answer": "The highest power of the variable with nonzero coefficient.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Polynomials", "question": "State the Factor Theorem.", "answer": "x - r is a factor of p(x) iff p(r) = 0.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Polynomials", "question": "State the Remainder Theorem.", "answer": "When p(x) is divided by x - r, the remainder is p(r).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Polynomials", "question": "How do you add polynomials?", "answer": "Add coefficients of like terms.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Polynomials", "question": "How do you multiply polynomials?", "answer": "Distribute each term of the first by each term of the second.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Sets", "question": "What is the union of sets A and B?", "answer": "A ∪ B = {x | x ∈ A or x ∈ B}.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Sets", "question": "What is the intersection of sets A and B?", "answer": "A ∩ B = {x | x ∈ A and x ∈ B}.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Sets", "question": "What is the complement of A in universe U?", "answer": "A^c = {x ∈ U | x ∉ A}.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Sets", "question": "What is the power set of A?", "answer": "The set of all subsets of A.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Sets", "question": "What is the Cartesian product A × B?", "answer": "All ordered pairs (a, b) with a ∈ A, b ∈ B.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Functions", "question": "What is a function?", "answer": "A relation where each element in the domain maps to exactly one element in the codomain.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Functions", "question": "What is an injective (one-to-one) function?", "answer": "f(a) = f(b) implies a = b.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Functions", "question": "What is a surjective (onto) function?", "answer": "Every element in the codomain is hit by at least one domain element.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Functions", "question": "What is a bijective function?", "answer": "Both injective and surjective; has an inverse.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Functions", "question": "What is function composition?", "answer": "(f ∘ g)(x) = f(g(x)).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is a^m * a^n?", "answer": "a^(m+n).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is a^0?", "answer": "1 (for a ≠ 0).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is a^(-n)?", "answer": "1/a^n.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is log_b(xy)?", "answer": "log_b(x) + log_b(y).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is the change of base formula?", "answer": "log_b(a) = log_c(a) / log_c(b).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Exponents and Logarithms", "question": "What is ln(e^x)?", "answer": "x.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is sin(θ) in a right triangle?", "answer": "opposite / hypotenuse.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is cos(θ) in a right triangle?", "answer": "adjacent / hypotenuse.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is the Pythagorean identity?", "answer": "sin²θ + cos²θ = 1.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is sin(2θ)?", "answer": "2 sinθ cosθ.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is cos(2θ)?", "answer": "cos²θ - sin²θ.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is sin(π/2)?", "answer": "1.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Trigonometry", "question": "What is cos(π)?", "answer": "-1.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Complex Numbers", "question": "What is a complex number?", "answer": "a + bi where i² = -1.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Complex Numbers", "question": "How do you multiply complex numbers?", "answer": "(a+bi)(c+di) = (ac-bd) + (ad+bc)i.", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Complex Numbers", "question": "What is the modulus of a + bi?", "answer": "sqrt(a² + b²).", "level": "undergraduate"}
+{"subject": "Basic Algebra", "topic": "Complex Numbers", "question": "What is De Moivre's theorem?", "answer": "(r cis θ)^n = r^n cis(nθ), where cis θ = cosθ + i sinθ.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is lim_{x→0} sin(x)/x?", "answer": "1", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the derivative of sin(x)?", "answer": "cos(x)", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the derivative of cos(x)?", "answer": "-sin(x)", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the derivative of e^x?", "answer": "e^x", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the derivative of ln(x)?", "answer": "1/x", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is the integral of 1/x?", "answer": "ln|x| + C", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is the integral of e^x?", "answer": "e^x + C", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the Taylor series for e^x?", "answer": "sum x^n / n! from n=0 to ∞", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the Taylor series for sin(x)?", "answer": "sum (-1)^n x^{2n+1} / (2n+1)!", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Multivariable", "question": "What is the gradient of a function?", "answer": "The vector of partial derivatives.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Multivariable", "question": "What is the directional derivative?", "answer": "∇f · u, where u is a unit vector in the direction.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Optimization", "question": "What is a critical point?", "answer": "Where the gradient is zero or undefined.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a Riemann sum?", "answer": "Approximation of the integral by summing f(x_i*) Δx over partitions.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is an improper integral?", "answer": "Integral with infinite limit or discontinuity in the interval; defined as a limit.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the comparison test for integrals?", "answer": "If 0 ≤ f ≤ g and ∫g converges then ∫f converges; if f ≥ g ≥0 and ∫g diverges then ∫f diverges.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the arc length of a parametric curve?", "answer": "∫_a^b sqrt( (dx/dt)^2 + (dy/dt)^2 ) dt.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is surface area of revolution?", "answer": "2π ∫ y ds where ds is the arc length element.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a directional derivative?", "answer": "Rate of change in direction of unit vector u: ∇f · u.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the Hessian matrix?", "answer": "Matrix of second partial derivatives, used in second derivative test.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a saddle point?", "answer": "Critical point where the function is neither local max nor min.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the method of Lagrange multipliers?", "answer": "For constrained optimization, solve ∇f = λ ∇g and the constraint.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a differential equation?", "answer": "Equation involving a function and its derivatives.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a separable differential equation?", "answer": "One that can be written as g(y) dy = f(x) dx, then integrate both sides.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the integrating factor for first-order linear DE?", "answer": "μ(x) = exp(∫ p(x) dx) for y' + p(x)y = q(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is a homogeneous second-order linear DE?", "answer": "y'' + p y' + q y = 0; solutions form a 2-dimensional vector space.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is the characteristic equation?", "answer": "For constant coeff, r^2 + p r + q = 0; roots determine solution form.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Advanced Undergrad", "question": "What is variation of parameters?", "answer": "Method to find particular solution for nonhomogeneous linear DE using the Wronskian.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is a limit?", "answer": "The value that a function approaches as the input approaches a point.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is continuity?", "answer": "A function is continuous at a if lim_{x→a} f(x) = f(a).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the derivative?", "answer": "The limit of the difference quotient; instantaneous rate of change.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the power rule?", "answer": "d/dx (x^n) = n x^{n-1}.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the product rule?", "answer": "(fg)' = f'g + fg'.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the quotient rule?", "answer": "(f/g)' = (f'g - fg') / g^2.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the chain rule?", "answer": "d/dx f(g(x)) = f'(g(x)) g'(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the fundamental theorem of calculus?", "answer": "∫_a^b f'(x) dx = f(b) - f(a); derivative of integral is the integrand.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is integration by substitution?", "answer": "∫ f(g(x)) g'(x) dx = ∫ f(u) du with u=g(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is integration by parts?", "answer": "∫ u dv = uv - ∫ v du.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is a Taylor polynomial?", "answer": "Approximation of a function by its derivatives at a point: sum f^{(k)}(a)/k! (x-a)^k.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the ratio test?", "answer": "For ∑ a_n, if lim |a_{n+1}/a_n| = L <1 converge abs, >1 diverge, =1 inconclusive.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the integral test?", "answer": "Positive decreasing f, ∑ f(n) converges iff ∫^∞ f converges.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the p-series?", "answer": "∑ 1/n^p converges for p>1.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is Green's theorem?", "answer": "Line integral over closed curve = double integral of curl (or ∂Q/∂x - ∂P/∂y).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the divergence theorem?", "answer": "Flux through closed surface = triple integral of divergence.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is Stokes' theorem?", "answer": "Line integral over boundary = surface integral of curl.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the gradient?", "answer": "Vector of partial derivatives; points in direction of steepest ascent.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is a critical point?", "answer": "Where gradient is zero or undefined.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the second derivative test?", "answer": "For functions of two variables, using Hessian determinant to classify critical points.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is the definition of the derivative?", "answer": "f'(x) = lim_{h→0} [f(x+h) - f(x)] / h, if the limit exists.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the product rule?", "answer": "(fg)' = f'g + fg'", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the chain rule?", "answer": "(f∘g)'(x) = f'(g(x)) g'(x)", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is the Fundamental Theorem of Calculus?", "answer": "If F' = f, then ∫_a^b f(x) dx = F(b) - F(a).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the comparison test?", "answer": "If 0 ≤ a_n ≤ b_n and sum b_n converges, then sum a_n converges. If a_n ≥ b_n ≥ 0 and sum b_n diverges, then sum a_n diverges.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Vector Calculus", "question": "What is the equation of a plane given a point and normal vector?", "answer": "n · (x - p0) = 0.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the power rule?", "answer": "d/dx [x^n] = n x^{n-1}.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the chain rule?", "answer": "(f(g(x)))' = f'(g(x)) * g'(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the fundamental theorem of calculus?", "answer": "If F' = f, then ∫_a^b f(x) dx = F(b) - F(a). Also d/dx ∫_a^x f = f(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is a Taylor series?", "answer": "The series f(a) + f'(a)(x-a) + f''(a)(x-a)^2/2! + ...", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is L'Hôpital's rule?", "answer": "For indeterminate forms 0/0 or ∞/∞, lim f/g = lim f'/g' if the latter exists.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the mean value theorem?", "answer": "If f continuous on [a,b] and differentiable on (a,b), there exists c in (a,b) with f'(c) = [f(b)-f(a)]/(b-a).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the divergence of a vector field?", "answer": "∇ · F = ∂F1/∂x + ∂F2/∂y + ∂F3/∂z.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is Stokes' theorem?", "answer": "∫_∂S F · dr = ∬_S (∇ × F) · dS.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is a conservative vector field?", "answer": "One that is the gradient of a scalar potential; equivalently, curl F = 0 on a simply connected domain.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the arc length formula?", "answer": "For a curve r(t), length = ∫ ||r'(t)|| dt.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is partial derivative?", "answer": "The derivative with respect to one variable treating others as constant.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Core Concepts", "question": "What is the gradient of a function?", "answer": "The vector of partial derivatives: ∇f = (∂f/∂x, ∂f/∂y, ∂f/∂z).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the p-series test?", "answer": "The series ∑ 1/n^p converges if and only if p > 1 (and diverges for p ≤ 1).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "State the ratio test for series.", "answer": "For ∑ a_n, let L = lim |a_{n+1}/a_n|. If L < 1 the series converges absolutely; if L > 1 it diverges; if L=1 the test is inconclusive.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "State the integral test.", "answer": "If f is positive, continuous, decreasing, and a_n = f(n), then ∑ a_n converges iff the integral from some N to ∞ of f(x) dx converges.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Multivariable", "question": "How do you compute the curl of a vector field F?", "answer": "∇ × F is the determinant of the matrix with rows (i,j,k), (∂/∂x, ∂/∂y, ∂/∂z), (F1, F2, F3).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Multivariable", "question": "State Green's Theorem.", "answer": "For a positively oriented simple closed curve C enclosing region R, ∮_C P dx + Q dy = ∬_R (∂Q/∂x - ∂P/∂y) dA.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Multivariable", "question": "State the Divergence Theorem.", "answer": "The triple integral of div F over a solid region equals the flux of F through the closed surface boundary.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is the limit definition of e^x?", "answer": "e^x = lim_{n→∞} (1 + x/n)^n.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Differential Equations", "question": "How do you solve a linear second-order ODE y'' + p(x)y' + q(x)y = g(x)?", "answer": "Find two independent solutions y1, y2 to the homogeneous equation, then general solution is c1 y1 + c2 y2 + particular solution yp (found e.g. by variation of parameters or undetermined coefficients if constant coeffs).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is the epsilon-delta definition of lim_{x→a} f(x) = L?", "answer": "For every ε>0 there exists δ>0 such that 0<|x-a|<δ implies |f(x)-L|<ε.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is L'Hôpital's rule?", "answer": "If lim f/g is 0/0 or ∞/∞, then lim f/g = lim f'/g' if the latter exists.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Limits", "question": "What is the squeeze theorem?", "answer": "If g(x) ≤ f(x) ≤ h(x) and lim g = lim h = L, then lim f = L.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the definition of the derivative?", "answer": "f'(a) = lim_{h→0} [f(a+h) - f(a)] / h.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the power rule?", "answer": "d/dx x^n = n x^{n-1}.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the product rule?", "answer": "(uv)' = u'v + uv'.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is d/dx sin x?", "answer": "cos x.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is d/dx e^x?", "answer": "e^x.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is d/dx ln x?", "answer": "1/x.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Derivatives", "question": "What is the mean value theorem?", "answer": "There exists c in (a,b) such that f'(c) = [f(b)-f(a)]/(b-a) if f continuous on [a,b] and differentiable on (a,b).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is the definition of the definite integral?", "answer": "The limit of Riemann sums Σ f(x_i*) Δx as n→∞.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is the Fundamental Theorem of Calculus?", "answer": "∫_a^b f(x) dx = F(b) - F(a) where F' = f.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is substitution?", "answer": "∫ f(g(x)) g'(x) dx = ∫ f(u) du with u=g(x).", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is ∫ x^n dx?", "answer": "x^{n+1}/(n+1) + C for n ≠ -1.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Integrals", "question": "What is ∫ 1/x dx?", "answer": "ln|x| + C.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the p-series test?", "answer": "Σ 1/n^p converges for p>1, diverges for p≤1.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the geometric series sum?", "answer": "Σ r^n = 1/(1-r) for |r|<1.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the ratio test?", "answer": "If lim |a_{n+1}/a_n| = L <1 converges; >1 diverges.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the Maclaurin series for e^x?", "answer": "Σ x^n / n!.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Series", "question": "What is the Taylor series?", "answer": "Σ [f^{(n)}(a)/n!] (x-a)^n.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Applications", "question": "How do you find local extrema?", "answer": "Critical points where f'=0 or undefined, then use first or second derivative test.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Applications", "question": "What is the second derivative test?", "answer": "If f'(c)=0 and f''(c)>0 local min; <0 local max.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Applications", "question": "What is the formula for arc length?", "answer": "∫ sqrt(1 + (dy/dx)^2) dx.", "level": "undergraduate"}
+{"subject": "Calculus", "topic": "Applications", "question": "What is the disk method for volume?", "answer": "π ∫ [R(x)]² dx.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "How many ways are there to choose k items from n distinct items without regard to order?", "answer": "The binomial coefficient C(n, k) = n! / (k! (n - k)!).", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "How many ways are there to arrange k items from n with regard to order?", "answer": "The permutation P(n, k) = n! / (n - k)!.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is the fundamental counting principle?", "answer": "If one task can be done in m ways and a second independent task in n ways, then both can be done in m × n ways.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is the number of subsets of a set with n elements?", "answer": "2^n, including the empty set and the full set.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is the binomial theorem?", "answer": "(x + y)^n = sum_{k=0}^n C(n, k) x^{n-k} y^k.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "How many ways to choose r items from n with repetition allowed, order doesn't matter?", "answer": "C(n + r - 1, r).", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is a permutation of a set?", "answer": "A rearrangement of its elements. The number of permutations of n distinct items is n!.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is the pigeonhole principle?", "answer": "If n items are put into m boxes with n > m, then at least one box contains more than one item.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "How many ways to arrange n items where some are identical?", "answer": "n! divided by the product of the factorials of the counts of each identical item.", "level": "undergraduate"}
+{"subject": "Combinatorics", "topic": "General", "question": "What is a combination?", "answer": "A selection of items where order does not matter. Contrast with permutation where order matters.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the Pythagorean theorem?", "answer": "In a right triangle with legs a, b and hypotenuse c, a^2 + b^2 = c^2.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the quadratic formula?", "answer": "For ax^2 + bx + c = 0, x = [-b ± sqrt(b^2 - 4ac)] / (2a).", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the unit circle?", "answer": "A circle of radius 1 centered at the origin. Used to define trigonometric functions: cos θ is the x-coordinate, sin θ the y-coordinate of the point at angle θ.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the definition of sine and cosine in a right triangle?", "answer": "sin θ = opposite / hypotenuse, cos θ = adjacent / hypotenuse.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is a radian?", "answer": "A unit of angle measure. One radian is the angle subtended by an arc equal in length to the radius. 2π radians = 360 degrees.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the distance formula in the plane?", "answer": "Distance between (x1,y1) and (x2,y2) is sqrt( (x2-x1)^2 + (y2-y1)^2 ).", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the midpoint formula?", "answer": "The midpoint between (x1,y1) and (x2,y2) is ( (x1+x2)/2 , (y1+y2)/2 ).", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the slope of a line through two points?", "answer": "m = (y2 - y1) / (x2 - x1).", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the equation of a circle with center (h,k) and radius r?", "answer": "(x - h)^2 + (y - k)^2 = r^2.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the fundamental theorem of algebra?", "answer": "Every non-constant polynomial with complex coefficients has at least one complex root. Consequently, a degree n polynomial has exactly n roots counting multiplicities.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is Euler's formula?", "answer": "e^{iθ} = cos θ + i sin θ. A special case is e^{iπ} + 1 = 0.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What are the addition formulas for sine and cosine?", "answer": "sin(a+b) = sin a cos b + cos a sin b; cos(a+b) = cos a cos b - sin a sin b.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the area of a triangle with sides a, b and included angle θ?", "answer": "(1/2) a b sin θ.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is a function?", "answer": "A relation that assigns to each element in the domain exactly one element in the range.", "level": "undergraduate"}
+{"subject": "High School Math", "topic": "General", "question": "What is the absolute value |x|?", "answer": "The distance of x from 0 on the real line: |x| = x if x ≥ 0, -x if x < 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is a symmetric matrix?", "answer": "A matrix equal to its transpose: A = A^T.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is a skew-symmetric matrix?", "answer": "A matrix equal to the negative of its transpose: A = -A^T.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is the determinant of a triangular matrix?", "answer": "The product of the diagonal entries.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Eigenvalues", "question": "Do similar matrices have the same eigenvalues?", "answer": "Yes.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vector Spaces", "question": "What is a subspace?", "answer": "A subset of a vector space that is itself a vector space under the same operations.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Maps", "question": "What is the kernel of a linear transformation?", "answer": "The set of vectors that map to the zero vector.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Maps", "question": "What is the image (range) of a linear transformation?", "answer": "The set of all vectors that are outputs of the transformation.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Inner Products", "question": "What is the triangle inequality?", "answer": "||a + b|| ≤ ||a|| + ||b||.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Orthogonality", "question": "What is an orthogonal matrix?", "answer": "A square matrix whose columns (and rows) are orthonormal, so Q^T Q = I.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Least Squares", "question": "What is the normal equation for least squares?", "answer": "A^T A x = A^T b.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the row echelon form?", "answer": "Matrix obtained by Gaussian elimination with leading 1's and zeros below pivots.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the reduced row echelon form (RREF)?", "answer": "Row echelon form where pivots are 1 and are the only nonzero in their columns.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the nullity?", "answer": "Dimension of the null space.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a free variable?", "answer": "Variable corresponding to a non-pivot column in RREF; can take any value.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the adjugate matrix?", "answer": "Transpose of the cofactor matrix; A * adj(A) = det(A) I.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is Cramer's rule?", "answer": "For Ax=b, x_i = det(A_i)/det(A) where A_i replaces i-th column with b.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a similar matrix?", "answer": "B = P^{-1} A P for invertible P; they represent the same linear map in different bases.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a Jordan form?", "answer": "Almost diagonal form with eigenvalues on diagonal and possible 1's on superdiagonal for defective matrices.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the spectral theorem?", "answer": "A real symmetric matrix is orthogonally diagonalizable; has real eigenvalues and orthonormal eigenvectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a positive semidefinite matrix?", "answer": "Symmetric matrix with all eigenvalues ≥ 0, or x^T A x ≥ 0 for all x.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the Moore-Penrose pseudoinverse?", "answer": "Generalized inverse; for full rank, A^+ = (A^T A)^{-1} A^T if tall.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a Householder reflection?", "answer": "Orthogonal matrix that reflects over a hyperplane; used in QR decomposition.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is QR decomposition?", "answer": "A = QR with Q orthogonal and R upper triangular.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is the condition number?", "answer": "Measure of sensitivity to perturbations; κ(A) = ||A|| ||A^{-1}||.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Additional", "question": "What is a Markov matrix?", "answer": "Nonnegative matrix with columns (or rows) summing to 1; used in stochastic processes.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a vector space?", "answer": "A set of vectors closed under addition and scalar multiplication satisfying the 10 axioms (or 8 common ones).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the span of a set of vectors?", "answer": "The set of all linear combinations of those vectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is linear independence?", "answer": "No vector is a linear combination of the others; only trivial combination gives zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a basis?", "answer": "A linearly independent spanning set.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the dimension?", "answer": "The cardinality of any basis.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a linear transformation?", "answer": "A map that preserves addition and scalar multiplication.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the kernel (null space)?", "answer": "Vectors mapped to zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the image (range)?", "answer": "The set of all vectors that are images under the map.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "State the rank-nullity theorem.", "answer": "dim(ker) + dim(im) = dim(domain).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a matrix representation of a linear map?", "answer": "Matrix whose columns are the images of basis vectors in coordinates.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the determinant?", "answer": "A scalar that is the signed volume scaling; det=0 iff singular.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the inverse of a matrix?", "answer": "Matrix B such that AB = BA = I; exists iff det ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is an eigenvalue?", "answer": "Scalar λ such that Av = λv for some v ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is an eigenvector?", "answer": "Nonzero vector v with Av = λv.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the characteristic polynomial?", "answer": "det(A - λI).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the Cayley-Hamilton theorem?", "answer": "Every square matrix satisfies its characteristic equation.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is diagonalization?", "answer": "A = PDP^{-1} where D is diagonal; possible if enough independent eigenvectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is an orthogonal set?", "answer": "Set of vectors where ⟨u,v⟩=0 for u≠v.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is an orthonormal basis?", "answer": "Orthogonal basis of unit vectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the Gram-Schmidt process?", "answer": "Orthogonalization of a basis.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the projection onto a subspace?", "answer": "The unique vector in the subspace closest to the given vector.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the least squares problem?", "answer": "Finding x minimizing ||Ax - b||; solved via normal equations A^T A x = A^T b.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the SVD?", "answer": "Singular Value Decomposition: A = UΣV^T with U,V orthogonal, Σ diagonal nonnegative.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the trace?", "answer": "Sum of diagonal entries; equal to sum of eigenvalues.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vector Spaces", "question": "What is the dimension of a vector space?", "answer": "The number of vectors in any basis.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Independence", "question": "When are vectors linearly independent?", "answer": "When the only linear combination that gives the zero vector has all coefficients zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrix Multiplication", "question": "What is the condition for matrix multiplication AB to be defined?", "answer": "The number of columns of A must equal the number of rows of B.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Inverse", "question": "What is the inverse of a 2x2 matrix [[a,b],[c,d]]?", "answer": "(1/(ad-bc)) * [[d, -b], [-c, a]], if ad-bc ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the null space (kernel) of a matrix A?", "answer": "The set of vectors x such that Ax = 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the column space of a matrix?", "answer": "The span of the columns of the matrix; the range of the associated linear map.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the rank of a matrix?", "answer": "The dimension of the column space (or row space).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a singular matrix?", "answer": "A square matrix that is not invertible, equivalently det=0 or rank < n.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "How do you find the inverse of a 2x2 matrix [[a,b],[c,d]]?", "answer": "(1/(ad-bc)) * [[d, -b], [-c, a]], if ad-bc ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the characteristic polynomial of a matrix A?", "answer": "det(A - λI).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the Cayley-Hamilton theorem?", "answer": "A square matrix satisfies its own characteristic equation: p(A) = 0 where p is the char poly.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a diagonalizable matrix?", "answer": "A matrix similar to a diagonal matrix, i.e., has a full set of eigenvectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the Gram-Schmidt process?", "answer": "An algorithm to orthogonalize a set of linearly independent vectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is an orthogonal matrix?", "answer": "A square matrix Q with Q^T Q = I, i.e., columns are orthonormal.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the trace of a matrix?", "answer": "The sum of the diagonal entries; invariant under similarity.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a positive definite matrix?", "answer": "A symmetric matrix A such that x^T A x > 0 for all nonzero x.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the singular value decomposition (SVD)?", "answer": "A = U Σ V^T where U, V orthogonal and Σ diagonal with nonnegative entries.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is the least squares solution to Ax = b?", "answer": "The solution to A^T A x = A^T b, minimizing ||Ax - b||.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Core Concepts", "question": "What is a change of basis matrix?", "answer": "The matrix P such that coordinates in new basis = P^{-1} * old coordinates, or [T]_{new} = P^{-1} [T]_{old} P.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vector Spaces", "question": "What is a vector space over a field F?", "answer": "A set V with addition and scalar multiplication by elements of F satisfying the usual axioms (associativity, commutativity, distributivity, existence of zero and inverses, etc.).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Independence", "question": "What does it mean for a set of vectors to be linearly independent?", "answer": "The only linear combination that equals the zero vector is the one with all coefficients zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Basis", "question": "What is a basis of a vector space?", "answer": "A linearly independent set that spans the vector space.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Dimension", "question": "What is the dimension of a vector space?", "answer": "The number of vectors in any basis (all bases have the same size).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Transformation", "question": "What is a linear transformation between vector spaces?", "answer": "A function T: V → W that preserves addition and scalar multiplication: T(u+v) = T(u)+T(v) and T(cu) = c T(u).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrix", "question": "How is a linear transformation represented by a matrix?", "answer": "With respect to chosen bases, the matrix whose columns are the coordinates of the images of the basis vectors.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Rank-Nullity", "question": "State the Rank-Nullity Theorem.", "answer": "For a linear map T: V → W between finite-dimensional spaces, dim(ker T) + dim(im T) = dim V.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Eigenvalues", "question": "What is an eigenvalue of a linear operator T?", "answer": "A scalar λ such that T(v) = λv for some nonzero vector v (an eigenvector).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Determinant", "question": "What does the determinant of a matrix measure?", "answer": "The signed volume scaling factor of the linear transformation; it is zero iff the matrix is singular (not invertible).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Inner Product", "question": "What is an inner product on a real vector space?", "answer": "A bilinear, symmetric, positive-definite form ⟨·,·⟩: V × V → ℝ.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vectors and Spaces", "question": "What is a vector?", "answer": "An element of a vector space; often an ordered n-tuple of numbers.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vectors and Spaces", "question": "What is a vector space?", "answer": "A set closed under addition and scalar multiplication satisfying the vector space axioms.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vectors and Spaces", "question": "What is dimension?", "answer": "The number of vectors in a basis.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vectors and Spaces", "question": "What does linearly independent mean?", "answer": "Only the trivial linear combination equals zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Vectors and Spaces", "question": "What is the span of a set?", "answer": "All linear combinations of the set.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is matrix multiplication?", "answer": "The (i,j) entry is the dot product of row i of the first and column j of the second.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is the identity matrix?", "answer": "I with 1s on the diagonal; AI=IA=A.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is the transpose?", "answer": "A^T has rows and columns swapped.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is the inverse of A?", "answer": "A^{-1} such that A A^{-1} = I; exists iff det A ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Matrices", "question": "What is the determinant of [[a,b],[c,d]]?", "answer": "ad - bc.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Transformations", "question": "What is a linear transformation?", "answer": "T(u+v)=T(u)+T(v) and T(cu)=c T(u).", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Transformations", "question": "What is the kernel?", "answer": "Vectors mapped to zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Transformations", "question": "What is the image?", "answer": "Vectors that are outputs of T.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Linear Transformations", "question": "What is the rank-nullity theorem?", "answer": "dim ker T + dim im T = dim domain.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Eigenvalues", "question": "What is an eigenvalue?", "answer": "λ such that A v = λ v for some v ≠ 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Eigenvalues", "question": "How do you find eigenvalues?", "answer": "Solve det(A - λ I) = 0.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Eigenvalues", "question": "What is diagonalizable?", "answer": "There exists a basis of eigenvectors; A = P D P^{-1}.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Orthogonality", "question": "What is the dot product?", "answer": "u · v = Σ u_i v_i = |u||v| cos θ.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Orthogonality", "question": "What is an orthogonal set?", "answer": "Pairwise dot products are zero.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Orthogonality", "question": "What is the Gram-Schmidt process?", "answer": "Orthogonalizes a basis.", "level": "undergraduate"}
+{"subject": "Linear Algebra", "topic": "Orthogonality", "question": "What are the normal equations for least squares?", "answer": "A^T A x = A^T b.", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is sin(π/6)?", "answer": "1/2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is sin(π/4)?", "answer": "√2 / 2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is sin(π/3)?", "answer": "√3 / 2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is cos(π/6)?", "answer": "√3 / 2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is cos(π/4)?", "answer": "√2 / 2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is cos(π/3)?", "answer": "1/2", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is tan(π/6)?", "answer": "√3 / 3", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is tan(π/4)?", "answer": "1", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is tan(π/3)?", "answer": "√3", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is the angle addition formula for sin(a+b)?", "answer": "sin(a)cos(b) + cos(a)sin(b)", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is the angle addition formula for cos(a+b)?", "answer": "cos(a)cos(b) - sin(a)sin(b)", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Trigonometry", "question": "What is the double-angle formula for sin(2t)?", "answer": "2 sin(t) cos(t)", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Algebra", "question": "How do you factor x^n - y^n?", "answer": "(x - y)(x^{n-1} + x^{n-2} y + ... + x y^{n-2} + y^{n-1})", "level": "undergraduate"}
+{"subject": "Precalculus", "topic": "Algebra", "question": "State Descartes' rule of signs.", "answer": "The number of positive real roots is equal to the number of sign changes in the coefficients, or less by an even number.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is the probability of an event?", "answer": "A number between 0 and 1 measuring the likelihood of the event.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is the addition rule for mutually exclusive events?", "answer": "P(A or B) = P(A) + P(B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is conditional probability?", "answer": "P(A|B) = P(A and B) / P(B), if P(B) > 0.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is Bayes' theorem?", "answer": "P(A|B) = P(B|A) P(A) / P(B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is independence?", "answer": "Events A and B are independent if P(A and B) = P(A)P(B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is a random variable?", "answer": "A function from the sample space to the real numbers.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is expected value?", "answer": "For discrete RV, E[X] = sum x * P(X=x).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is variance?", "answer": "Var(X) = E[(X - μ)^2] = E[X^2] - μ^2.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is the binomial distribution?", "answer": "Number of successes in n independent Bernoulli trials with success probability p: P(K=k) = C(n,k) p^k (1-p)^{n-k}.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Basics", "question": "What is the normal distribution?", "answer": "Continuous distribution with density (1/(σ√(2π))) exp(-(x-μ)^2/(2σ^2)).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Combinatorics", "question": "What is the number of permutations of n distinct objects?", "answer": "n!.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Combinatorics", "question": "What is the number of combinations C(n,k)?", "answer": "n! / (k! (n-k)!).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Combinatorics", "question": "What is the binomial theorem?", "answer": "(x + y)^n = Σ C(n,k) x^{n-k} y^k.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Combinatorics", "question": "What is the number of ways to arrange n objects with repetitions?", "answer": "If k types with counts n1,...,nk, then n! / (n1! ... nk!).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Probability Basics", "question": "What is the classical definition of probability?", "answer": "Number of favorable outcomes / total number of equally likely outcomes.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Probability Basics", "question": "What is the general addition rule?", "answer": "P(A or B) = P(A) + P(B) - P(A and B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Probability Basics", "question": "What is conditional probability P(A|B)?", "answer": "P(A and B) / P(B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Probability Basics", "question": "What are independent events?", "answer": "P(A and B) = P(A) P(B).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is a Bernoulli distribution?", "answer": "P(X=1) = p, P(X=0) = 1-p.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is the binomial distribution?", "answer": "P(X=k) = C(n,k) p^k (1-p)^{n-k}.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is the Poisson distribution?", "answer": "P(X=k) = e^{-λ} λ^k / k!.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is the normal distribution?", "answer": "Bell-shaped; mean μ, variance σ²; pdf (1/(σ√(2π))) exp(-(x-μ)²/(2σ²)).", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is the expected value E[X]?", "answer": "Σ x p(x) for discrete; ∫ x f(x) dx for continuous.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Distributions", "question": "What is the variance?", "answer": "E[(X - μ)²] = E[X²] - (E[X])².", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Theorems", "question": "What is the law of large numbers?", "answer": "The sample average converges to the expected value as n→∞.", "level": "undergraduate"}
+{"subject": "Probability", "topic": "Theorems", "question": "What is the central limit theorem?", "answer": "The sum (or average) of many i.i.d. random variables approaches a normal distribution.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the law of total probability?", "answer": "P(A) = sum P(A|B_i) P(B_i) over a partition {B_i}.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is a continuous random variable?", "answer": "One with a probability density function f such that P(a ≤ X ≤ b) = ∫_a^b f(x) dx.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the cumulative distribution function (CDF)?", "answer": "F(x) = P(X ≤ x).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the moment generating function?", "answer": "M(t) = E[e^{tX}]; useful for finding moments.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is covariance?", "answer": "Cov(X,Y) = E[(X-μx)(Y-μy)] = E[XY] - μx μy.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the correlation coefficient?", "answer": "ρ = Cov(X,Y) / (σx σy); measures linear dependence.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the chi-squared distribution?", "answer": "Sum of squares of standard normals; used in goodness-of-fit tests.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is a t-distribution?", "answer": "Distribution of (sample mean - μ)/(s/√n); used when σ unknown.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is type I error?", "answer": "Rejecting a true null hypothesis (false positive).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is type II error?", "answer": "Failing to reject a false null hypothesis (false negative).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is power of a test?", "answer": "1 - β, the probability of correctly rejecting a false null.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the law of large numbers?", "answer": "Sample average converges to the expected value as sample size increases.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is a geometric distribution?", "answer": "Number of trials until first success in Bernoulli trials.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is the exponential distribution?", "answer": "Continuous distribution for waiting times; memoryless property.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Additional", "question": "What is maximum likelihood estimation?", "answer": "Choosing parameters that maximize the likelihood of the observed data.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is a sample space?", "answer": "The set of all possible outcomes of an experiment.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is an event?", "answer": "A subset of the sample space.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the classical probability?", "answer": "Number of favorable outcomes over total equally likely outcomes.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the addition rule?", "answer": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is conditional probability?", "answer": "P(A|B) = P(A∩B)/P(B).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is independence?", "answer": "P(A∩B) = P(A)P(B).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is Bayes' theorem?", "answer": "P(A|B) = [P(B|A)P(A)] / P(B).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is a random variable?", "answer": "A function assigning a real number to each outcome.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the expected value?", "answer": "Long-run average; for discrete, sum x p(x).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is variance?", "answer": "Expected squared deviation from the mean; measures spread.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is standard deviation?", "answer": "Square root of variance.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the binomial distribution?", "answer": "Number of successes in n independent trials with probability p.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the Poisson distribution?", "answer": "Number of events in a fixed interval, with mean λ.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the normal distribution?", "answer": "Bell curve with mean μ and std σ; many natural phenomena approximate it.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is the central limit theorem?", "answer": "Sample means of large samples are approximately normal, regardless of population distribution.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is a null hypothesis?", "answer": "The default assumption, often of no effect, that we try to reject.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is a p-value?", "answer": "Probability of observing data at least as extreme as observed, assuming null is true.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is a confidence interval?", "answer": "Range of values likely to contain the true parameter, with given confidence level.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is linear regression?", "answer": "Modeling the relationship between a dependent variable and one or more independent variables as linear.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Basics", "question": "What is correlation?", "answer": "Measure of linear association between two variables, between -1 and 1.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Combinatorics", "question": "How many ways to arrange k distinct items out of n?", "answer": "P(n,k) = n! / (n-k)!", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Combinatorics", "question": "What is the pigeonhole principle?", "answer": "If n items are put into m containers with n > m, then at least one container has more than one item.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Probability", "question": "What is the addition rule for probability?", "answer": "P(A or B) = P(A) + P(B) - P(A and B).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Probability", "question": "What is the law of total probability?", "answer": "P(A) = sum P(A|B_i) P(B_i) over a partition B_i.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Random Variables", "question": "What is a discrete random variable?", "answer": "One that takes countable values, with probability mass function summing to 1.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Random Variables", "question": "What is a continuous random variable?", "answer": "One with a probability density function integrating to 1 over its range.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Distributions", "question": "What is the mean and variance of a binomial distribution?", "answer": "Mean np, variance np(1-p).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Distributions", "question": "What is the geometric distribution?", "answer": "Number of trials until first success, P(X=k) = (1-p)^{k-1} p.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Statistics", "question": "What is a sample standard deviation?", "answer": "Square root of the sample variance.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Statistics", "question": "What is covariance?", "answer": "E[(X-μx)(Y-μy)] = E[XY] - μx μy.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Hypothesis Testing", "question": "What is the significance level α?", "answer": "The threshold for p-value below which we reject the null hypothesis, often 0.05.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Hypothesis Testing", "question": "What is the power of a test?", "answer": "1 - β, the probability of correctly rejecting a false null hypothesis.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Regression", "question": "What is R-squared in linear regression?", "answer": "The proportion of variance in the dependent variable explained by the independent variables.", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Probability", "question": "What is the inclusion-exclusion principle for three sets?", "answer": "P(A∪B∪C) = P(A)+P(B)+P(C) - P(A∩B)-P(A∩C)-P(B∩C) + P(A∩B∩C).", "level": "undergraduate"}
+{"subject": "Probability and Statistics", "topic": "Combinatorics", "question": "What is the multinomial coefficient?", "answer": "n! / (k1! k2! ... km!) for dividing n items into m groups of sizes ki.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Descriptive", "question": "What is the mean?", "answer": "The arithmetic average: Σ x_i / n.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Descriptive", "question": "What is the median?", "answer": "The middle value when data is ordered.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Descriptive", "question": "What is the mode?", "answer": "The most frequent value.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Descriptive", "question": "What is the standard deviation?", "answer": "The square root of the variance.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Descriptive", "question": "What is a z-score?", "answer": "(x - μ) / σ.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is a confidence interval?", "answer": "An interval that contains the true parameter with a specified probability (e.g., 95%).", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is a null hypothesis?", "answer": "The hypothesis of no effect or no difference, typically denoted H0.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is a p-value?", "answer": "The probability of observing data at least as extreme as the actual data, assuming H0 is true.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is Type I error?", "answer": "Rejecting H0 when it is true (false positive).", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is Type II error?", "answer": "Failing to reject H0 when it is false (false negative).", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Inference", "question": "What is the t-test?", "answer": "A test for the mean when the variance is unknown and sample size is small, using the t-distribution.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Hypothesis Testing", "question": "What is the significance level α?", "answer": "The probability of Type I error; typically 0.05.", "level": "undergraduate"}
+{"subject": "Statistics", "topic": "Hypothesis Testing", "question": "When do you reject H0?", "answer": "If p-value < α, or if the test statistic falls in the rejection region.", "level": "undergraduate"}

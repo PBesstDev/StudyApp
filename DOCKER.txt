@@ -1,0 +1,44 @@
+Step 0) Launch PowerShell
+
+
+Step 1) Pull the image:
+docker pull postgres:16
+
+Step 2) Start the container:
+docker run -d --name study-db -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=StudyH%40rd123 -e POSTGRES_DB=studyapp -p 5432:5432 -v pgdata:/var/lib/postgresql/data --restart unless-stopped pgvector/pgvector:pg19
+
+Step 2.5) Enable pgVector extension (once per database)
+docker exec -it study-db psql -U postgres -d studyapp -c "CREATE EXTENSION IF NOT EXISTS vector;"
+
+Step 3) Confirm that it is running:
+docker ps
+docker logs study-db
+
+Step 4) Confirm that database works:
+SELECT extversion FROM pg_extension WHERE extname = 'vector';
+CREATE TABLE items (id serial PRIMARY KEY, embedding vector(3));
+INSERT INTO items (embedding) VALUES ('[1,2,3]'), ('[4,5,6]');
+SELECT * FROM items ORDER BY embedding <-> '[3,1,2]' LIMIT 1;
+
+*************************
+Daily commands
+*************************
+01) Connect to docker:
+docker exec -it study-db psql -U postgres -d studyapp
+
+02) Exit:
+\q
+
+03) pgAdmin:
+GUI tools like pgAdmin or DBeaver connect to localhost:5432 with the same user and password.
+
+04) Study app connecting to server:
+Update the .env file, a la DATABASE_URL=postgres://postgres:changeme@localhost:5432/studyapp
+
+05) Start/stop:
+docker stop study-db = stop
+docker start study-db = start
+
+06) Partial stop:
+docker rm -f study-db  = removes the container but keeps the pgdata volume. 
+docker volume rm pgdata  = afterwards deletes the data for good.

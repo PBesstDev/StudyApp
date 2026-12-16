@@ -1,0 +1,572 @@
+/* =========================================================
+   App.css - component styles for the flashcard study app
+   (imported by App.jsx; colors come from index.css variables)
+   ========================================================= */
+
+/* ---------- Header and tab menu ---------- */
+header {
+  padding: 20px 0 0;
+  text-align: center;
+}
+
+header h2 {
+  margin: 0 0 16px;
+  font-size: 26px;
+  letter-spacing: -0.3px;
+}
+
+header menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+}
+
+.tab-button {
+  background: transparent;
+  color: var(--text);
+  padding: 8px 18px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.tab-button:hover:not(:disabled) {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Log Out sits first in the menu; tint it gently */
+header menu .tab-button:first-child:hover {
+  background: var(--discard-soft);
+  color: var(--discard);
+}
+
+/* ---------- Panels: forms and content blocks ---------- */
+form,
+#content,
+#root > div > div:has(> h2) {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+form,
+#content,
+#root > div > div:has(> h2) {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Create: the dropdown sits in #content, so flatten the form inside it */
+#content > form {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* Save/Load: flatten the download form inside its panel */
+#root > div > div:has(> h2) > form {
+  padding: 16px 0 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+#root > div > div:has(> h2) > h2:not(:first-child) {
+  margin-top: 12px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+/* ---------- Inputs and selects ---------- */
+input[type="text"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 11px 14px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;
+}
+
+input::placeholder {
+  color: var(--text);
+  opacity: 0.7;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+  outline: none;
+  background: var(--surface);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+select {
+  cursor: pointer;
+}
+
+#flashcard-subject {
+  width: 100%;
+}
+
+/* File picker on the Save/Load page */
+input[type="file"] {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 20px 14px;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 2px dashed var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+input[type="file"]:hover {
+  border-color: var(--accent);
+}
+
+input[type="file"]::file-selector-button {
+  margin-right: 12px;
+  padding: 8px 14px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  padding: 10px 20px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Register button: secondary outline style */
+.study-button {
+  color: var(--accent);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.study-button:hover:not(:disabled) {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Login / Register side by side */
+form:has(> .study-button) {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+form:has(> .study-button) input {
+  flex: 1 1 100%;
+}
+
+form:has(> .study-button) button {
+  flex: 1 1 0;
+}
+
+/* Search results toolbar: "Select all" / "Add N to study session" */
+#root > div > div:has(> button) {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#root > div > div:has(> button) > button:first-child {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ---------- Search results list ---------- */
+#root ul {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+
+#root ul li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+#root ul li:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+#root ul li label {
+  position: relative;
+  display: block;
+  padding: 14px 16px 14px 44px;
+  cursor: pointer;
+  line-height: 1.45;
+}
+
+#root ul li input[type="checkbox"] {
+  position: absolute;
+  left: 16px;
+  top: 17px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Highlight checked cards */
+#root ul li:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+#root ul li strong {
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+/* Search results - Semantic search score: */ 
+/* A tag, not part of the card's study info */
+#root ul li .match-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), #9b8cf5);
+  border-radius: 999px;
+}
+
+/* Leave room so long text doesn't run under the badge */
+#root ul li label:has(.match-badge) {
+  padding-right: 92px;
+}
+
+/* ---------- The study flashcard ----------
+   NOTE: react-draggable sets "transform" on .study-card, so this rule
+   must NOT use transform or a transform transition. */
+.study-card {
+  position: relative;
+  width: min(420px, 100%);
+  min-height: 280px;
+  margin: 24px auto 8px;
+  padding: 56px 28px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow-card);
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+  overflow: hidden;
+}
+
+.study-card:active {
+  cursor: grabbing;
+}
+
+/* Colored bar across the top of the card */
+.study-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 8px;
+  background: linear-gradient(90deg, var(--accent), #9b8cf5);
+}
+
+/* Subject name as a small pill */
+.study-card .title {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.study-card .data {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text-h);
+  overflow-wrap: anywhere;
+}
+
+/* "Keep" / "Discard" label shown while dragging */
+.study-card .hint {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.study-card .hint:empty {
+  display: none;
+}
+
+/* Swipe directions for users: left = Keep (green), right = Discard (red).
+   These use the optional hint classes from StudyCard.jsx. */
+.study-card .hint.keep {
+  color: var(--keep);
+}
+
+.study-card .hint.discard {
+  color: var(--discard);
+}
+
+.study-card:has(.hint.keep) {
+  border-color: var(--keep);
+  background: linear-gradient(var(--keep-soft), var(--surface) 45%);
+}
+
+.study-card:has(.hint.discard) {
+  border-color: var(--discard);
+  background: linear-gradient(var(--discard-soft), var(--surface) 45%);
+}
+
+/* Static reminder under the card (only if the optional markup is added) */
+.swipe-help {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.swipe-help .keep {
+  color: var(--keep);
+  font-weight: 600;
+}
+
+.swipe-help .discard {
+  color: var(--discard);
+  font-weight: 600;
+}
+
+/* ---------- AI (semantic) search button ---------- */
+.search-form {
+  position: relative;
+}
+
+.ai-search-button {
+  position: absolute;
+  top: -14px;
+  right: -14px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--accent), #9b8cf5, #6ec3ff, var(--accent));
+  background-size: 300% 300%;
+  animation: ai-glow 2.4s ease-in-out infinite, ai-shift 6s linear infinite;
+}
+
+/* Shine that sweeps across the button */
+.ai-search-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.6) 50%, transparent 70%);
+  transform: translateX(-120%);
+  animation: ai-shine 3s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.ai-search-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--accent), #9b8cf5, #6ec3ff, var(--accent));
+  background-size: 300% 300%;
+}
+
+.ai-search-button svg {
+  position: relative;
+  z-index: 1;
+  width: 20px;
+  height: 20px;
+  fill: #fff;
+  animation: ai-twinkle 2.4s ease-in-out infinite;
+}
+
+.ai-search-button .spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ai-spark 1.2s ease-in-out infinite;
+}
+
+/* Pop when clicked */
+.ai-search-button:active:not(:disabled) {
+  transform: scale(0.88);
+}
+
+.ai-search-button:active svg {
+  animation: ai-spin 0.5s ease-out;
+}
+
+@keyframes ai-glow {
+  0%, 100% { box-shadow: 0 0 0 3px var(--surface), 0 0 6px 1px rgba(155, 140, 245, 0.4); }
+  50%      { box-shadow: 0 0 0 3px var(--surface), 0 0 20px 6px rgba(155, 140, 245, 0.85); }
+}
+
+@keyframes ai-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes ai-shine {
+  0%, 60% { transform: translateX(-120%); }
+  100%    { transform: translateX(120%); }
+}
+
+@keyframes ai-twinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50%      { transform: scale(0.8) rotate(20deg); }
+}
+
+@keyframes ai-spark {
+  0%, 100% { transform: scale(0.3); opacity: 0.1; }
+  50%      { transform: scale(1.2); opacity: 1; }
+}
+
+@keyframes ai-spin {
+  from { transform: rotate(0deg) scale(1.2); }
+  to   { transform: rotate(180deg) scale(1); }
+}
+
+/* Reduced motion: keep only a gentle glow instead of switching everything off */
+@media (prefers-reduced-motion: reduce) {
+  .ai-search-button { animation: ai-glow 4s ease-in-out infinite; }
+  .ai-search-button::after,
+  .ai-search-button svg,
+  .ai-search-button .spark { animation: none; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  header h2 {
+    font-size: 22px;
+  }
+
+  header menu {
+    border-radius: 18px;
+  }
+
+  .tab-button {
+    padding: 8px 12px;
+  }
+
+  /* Currently open tab */
+  .tab-button.selected,
+  .tab-button.selected:hover:not(:disabled) {
+    background: var(--accent);
+    color: #fff;
+  }
+  
+  form,
+  #content,
+  #root > div > div:has(> h2) {
+    padding: 18px;
+  }
+
+  .study-card {
+    min-height: 240px;
+    padding: 56px 20px 44px;
+  }
+
+  .study-card .data {
+    font-size: 20px;
+  }
+  .ai-search-button { 
+    top: -10px; 
+    right: -6px; 
+  }
+}
